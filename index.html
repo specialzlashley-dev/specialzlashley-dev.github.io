@@ -9,6 +9,16 @@
   <li>Motion design</li>
 </ul>
 h1 span { text-shadow: 0 0 25px #e8b93a; }
+main { animation: fadeIn 1.5s ease; }
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: none; }
+}button { background: var(--gold); color: #000; border: 0; border-radius: 30px; padding: .8rem 1.5rem; font-weight: bold; cursor: pointer; }
+button:hover { transform: scale(1.05); }
+<p>© <span id="year"></span> Specialzl Ashley</p>
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
 <button onclick="this.textContent = 'Thanks for visiting Specialzl Ashley!'">
   Say hello
 </button>
