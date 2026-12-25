@@ -4,6 +4,18 @@
   "alternateName": "Specialzl Ashley",
 <h2>My skills</h2>
 <ul>
+  <script>
+  const tag = document.querySelector('.tagline');
+  const words = tag.textContent;
+  tag.textContent = '';
+  let i = 0;
+  const typing = setInterval(() => {
+    tag.textContent += words[i++];
+    if (i >= words.length) clearInterval(typing);
+  }, 80);
+</script>
+  body.light { --bg: #fffaf0; --silver: #222; --gold: #8a6500; }
+  <button onclick="document.body.classList.toggle('light')">Change theme</button>
   <li>HTML and CSS</li>
   <li>Website building</li>
   <li>Motion design</li>
