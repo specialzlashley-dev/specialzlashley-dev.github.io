@@ -1,78 +1,85 @@
-<title>Ashani Nathaniel | Founder of Specialzl Ashley</title>
-<meta name="description" content="Ashani Nathaniel is the founder of Specialzl Ashley, a coder and creator.">
-  "name": "Ashani Nathaniel",
-  "alternateName": "Specialzl Ashley",
-<h2>My skills</h2>
-<ul>
-  <script>
-  const tag = document.querySelector('.tagline');
-  const words = tag.textContent;
-  tag.textContent = '';
-  let i = 0;
-  const typing = setInterval(() => {
-    tag.textContent += words[i++];
-    if (i >= words.length) clearInterval(typing);
-  }, 80);
-</script>
-  body.light { --bg: #fffaf0; --silver: #222; --gold: #8a6500; }
-  <button onclick="document.body.classList.toggle('light')">Change theme</button>
-  <li>HTML and CSS</li>
-  <li>Website building</li>
-  <li>Motion design</li>
-</ul>
-h1 span { text-shadow: 0 0 25px #e8b93a; }
-main { animation: fadeIn 1.5s ease; }
-@keyframes fadeIn {
-  from { opacity: 0; transform: translateY(20px); }
-  to { opacity: 1; transform: none; }
-}button { background: var(--gold); color: #000; border: 0; border-radius: 30px; padding: .8rem 1.5rem; font-weight: bold; cursor: pointer; }
-button:hover { transform: scale(1.05); }
-<p>© <span id="year"></span> Specialzl Ashley</p>
-<script>
-  document.getElementById("year").textContent = new Date().getFullYear();
-</script>
-<button onclick="this.textContent = 'Thanks for visiting Specialzl Ashley!'">
-  Say hello
-</button>
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta name="google-site-verification" content="0GI2x1DV3pfHvHVFH8UHXEeP-SOjJjYYVSpeNlnHbow" />
+<meta name="google-site-verification" content="0GI2x1DV3pfHvHVFH8UHXEeP-SOjJjYYVSpeNlnHbow" />
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Specialzl Ashley | Founder and Coder</title>
-<meta name="description" content="Official website of Specialzl Ashley, coder and founder of Specialzl Ashley Motion Lab.">
-<meta property="og:title" content="Specialzl Ashley | Founder and Coder">
-<meta property="og:description" content="Imagination. Motion. Impact.">
+<title>Ashani Nathaniel | Founder of Specialzl Ashley</title>
+<meta name="description" content="Ashani Nathaniel is the founder of Specialzl Ashley, a coder and creator.">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Person",
-  "name": "Specialzl Ashley",
-  "jobTitle": "Founder",
-  "worksFor": { "@type": "Organization", "name": "Specialzl Ashley Motion Lab" }
+  "name": "Ashani Nathaniel",
+  "alternateName": "Specialzl Ashley",
+  "url": "https://specialzlashley-dev.github.io/"
 }
 </script>
 <style>
-  :root { color-scheme: dark; --bg:#0c0a06; --gold:#e8b93a; --silver:#d9d9de; }
-  body { margin:0; background:var(--bg); color:var(--silver); font:1.05rem/1.7 system-ui, sans-serif; }
-  main { max-width:40rem; margin:0 auto; padding:4rem 1.5rem; }
-  h1 { font-size:clamp(2.5rem,11vw,5rem); line-height:1; margin:0; text-transform:uppercase; }
-  h1 span { display:block; color:var(--gold); }
-  h2 { color:var(--gold); margin-top:3rem; }
-  .tagline { border-top:2px solid var(--gold); padding-top:1rem; letter-spacing:.2em; }
+  :root { --bg:#0c0a06; --card:#17140e; --text:#e6e6e6; --gold:#e8b93a; --navy:#000000; }
+  html { scroll-behavior:smooth; }
+  body { margin:0; background:var(--bg); color:var(--text); font:1.05rem/1.7 system-ui, sans-serif; }
+  nav { display:flex; flex-wrap:wrap; justify-content:space-between; gap:1rem; padding:1rem 6%; border-bottom:1px solid #3a3322; }
+  nav { background:var(--navy); color:#fff; }
+  nav a { color:#fff; text-decoration:none; margin-left:1.2rem; }
+  nav a:hover { text-decoration:underline; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(13rem,1fr)); gap:1rem; }
+  .grid div { border-top:3px solid var(--gold); padding-top:.5rem; }
+  header { text-align:center; padding:6rem 1.5rem; }
+  h1, h2 { font-family:Georgia, serif; font-weight:normal; }
+  h1 { font-size:clamp(2.2rem,8vw,4rem); margin:0; }
+  h2 { color:var(--gold); margin-top:0; }
+  .line { width:80px; height:2px; background:var(--gold); margin:1.5rem auto; }
+  main { max-width:56rem; margin:auto; padding:0 1.5rem; }
+  section { background:var(--card); border:1px solid #3a3322; border-radius:8px; padding:2rem; margin-bottom:1.5rem; }
+  footer { text-align:center; padding:2rem; color:#a8a29a; }
 </style>
 </head>
 <body>
+<nav>
+  <strong>Specialzl Ashley</strong>
+  <span><a href="#about">About</a><a href="#mission">Mission</a><a href="#services">Focus</a><a href="#skills">Skills</a><a href="#work">Work</a></span>
+</nav>
+<header>
+  <h1>Ashani Nathaniel</h1>
+  <div class="line"></div>
+  <p>Founder of Specialzl Ashley<br>Imagination. Motion. Impact.</p>
+</header>
 <main>
-  <h1>Specialzl <span>Ashley</span></h1>
-  <p class="tagline">Imagination. Motion. Impact.</p>
-
-  <h2>About me</h2>
-  <p>I am Specialzl Ashley, a coder and the founder of Specialzl Ashley Motion Lab.</p>
-
-  <h2>My work</h2>
-  <p>Websites and motion projects. Add your own projects and links here.</p>
+  <section id="about">
+    <h2>About</h2>
+    <p>I am Ashani Nathaniel, founder of Specialzl Ashley. I am a coder and creator.</p>
+  </section>
+  <section id="mission">
+    <h2>Mission</h2>
+    <p>To turn imagination into motion and create work that has a positive impact.</p>
+  </section>
+  <section id="services">
+    <h2>Areas of Focus</h2>
+    <div class="grid">
+      <div><h3>Web Development</h3><p>Building clear and simple websites.</p></div>
+      <div><h3>Motion</h3><p>Exploring animation and moving design.</p></div>
+      <div><h3>Content</h3><p>Creating and sharing original ideas.</p></div>
+    </div>
+  </section>
+  <section>
+    <h2>Values</h2>
+    <p>Creativity. Honesty. Continuous learning.</p>
+  </section>
+  <section id="skills">
+    <h2>Skills</h2>
+    <ul>
+      <li>HTML and CSS</li>
+      <li>Website building</li>
+      <li>Content creation</li>
+    </ul>
+  </section>
+  <section id="work">
+    <h2>Work</h2>
+    <p>This website is my first published project. More work is coming soon.</p>
+  </section>
 </main>
+<footer>© 2026 Specialzl Ashley. All rights reserved.</footer>
 </body>
 </html>
+
